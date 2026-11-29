@@ -214,7 +214,7 @@ server.registerTool(
       "Search Google Hotels for a destination and stay dates. Returns one row per property with nightly price, stay total with taxes and fees, star class, rating, review count, deal label, and amenities.",
     annotations: {
       title: "Get Google Hotels prices",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
