@@ -1,0 +1,25 @@
+{
+  "name": "mcp-google-hotels-prices",
+  "version": "1.0.4",
+  "description": "MCP server for Google Hotels Prices: hotel prices by destination and dates from Google Hotels.",
+  "mcpServers": {
+    "mcp-google-hotels-prices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-hotels-prices"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
