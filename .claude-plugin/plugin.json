@@ -1,0 +1,48 @@
+{
+  "name": "mamba-google-hotels-prices",
+  "displayName": "Google Hotels Prices",
+  "version": "1.0.4",
+  "description": "MCP server for Google Hotels Prices: hotel prices by destination and dates from Google Hotels.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-hotels-prices",
+  "repository": "https://github.com/mambalabsdev/mcp-google-hotels-prices",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google-hotels",
+    "hotel-prices",
+    "travel",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/google-hotels-prices",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-google-hotels-prices/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-google-hotels-prices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-hotels-prices@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
