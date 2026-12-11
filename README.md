@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Google Hotels Prices actor on Apify. Google Hotels prices as rows.
 
+![Google Hotels Prices output sample](docs/screenshots/google-hotels-prices.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
