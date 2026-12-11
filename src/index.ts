@@ -228,6 +228,7 @@ server.registerTool(
       hotels_only: z.boolean().optional().describe("true: keep only properties Google gives a star class, and drop vacation rentals and unclassified properties (free). Default false."),
       priced_only: z.boolean().optional().describe("true: leave out properties Google shows with no price for your dates. Default false, which returns them as free rows."),
       dedupe: z.boolean().optional().describe("true (default): a property already returned for the same dates in this run is skipped and not charged."),
+      state_key: z.string().optional().describe("Optional. Names the price history, for example lisbon-june-watch. With it, each property row adds the last run's nightly price for the same dates (previous_price_nightly), the change in percent (price_change_pct), and when that run was (previous_check_at). Empty keeps no history."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },
